@@ -6,7 +6,7 @@
 
 <br />
 
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=nephh&repo=ez-json&show_owner=true&theme=dracula)](https://github.com/nephh/screenpath)
+[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=nephh&repo=screenpath&show_owner=true&theme=dracula)](https://github.com/nephh/screenpath)
 
 </div>
 
